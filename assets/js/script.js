@@ -6,7 +6,6 @@ const input = document.querySelector("input");
 function addItem(event) {
     if (event.key === "Enter") {
         const li = document.createElement("li");
-
         li.textContent = input.value;
         ul.appendChild(li);
         input.value = "";

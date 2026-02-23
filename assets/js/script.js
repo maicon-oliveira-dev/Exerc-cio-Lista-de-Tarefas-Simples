@@ -8,13 +8,13 @@ function addItem(event) {
         const li = document.createElement("li");
 
         li.textContent = input.value;
-        ul.appendChild(li);
+        ul.appendChild(li);  
         input.value = "";
 
 }};
 
 
-input.addEventListener("keypress", addItem);
+input.addEventListener("keyup", addItem);
 
 // remover item ao clicar
 function removeItem(event) {
